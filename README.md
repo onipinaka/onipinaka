@@ -71,7 +71,7 @@ I don’t really care much about academics or tech buzzwords – I just like lea
       <h3 align="center">Unnati 5eCell</h3>
       <div align="center">
         <a href="https://www.unnati5ecell.tech/" target="_blank">
-          <img src="./e848d5d9-fca7-4ca7-9e99-eb07d7d72d89.png" width="400" alt="Unnati Logo">
+          <img src="https://raw.githubusercontent.com/onipinaka/onipinaka/main/assets/unnati-logo.png" width="400" alt="Unnati Logo">
         </a>
         <p>
           <a href="https://www.unnati5ecell.tech/" target="_blank">
