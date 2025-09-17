@@ -114,7 +114,7 @@ I don’t really care much about academics or tech buzzwords – I just like lea
     <img src="https://github-readme-streak-stats.herokuapp.com/?user=onipinaka&theme=nightowl&hide_border=false" alt="Pinak streak" />
 </td>
 <td width="50%" align="center">
-    <img src="https://github-readme-stats.anuraghazra1.vercel.app/api/top-langs/?username=onipinaka&theme=nightowl&hide_border=false&langs_count=10"/>
+    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=onipinaka&theme=nightowl&hide_border=false&langs_count=10"/>
 </td>
 </tr>
 </table>
