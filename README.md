@@ -79,7 +79,7 @@ I don’t really care much about academics or tech buzzwords – I just like lea
             <img src="https://img.shields.io/badge/PROJECT-LIVE-blue?style=for-the-badge&logo=github&logoColor=black">
           </a>
         </p>
-        <p><strong>Unnati 5eCell</strong> is a dynamic platform built with the MERN stack, designed to empower entrepreneurship and innovation. Currently being actively developed and scaled.</p>
+        <p><strong>Unnati </strong> is a Responsive Website built with the React.js and Tailwind v4, designed to empower entrepreneurship and innovation. Currently being actively developed and scaled. for upcoming event, will be used to get 1000+ registrations through this</p>
       </div>
     </td>
   </tr>
