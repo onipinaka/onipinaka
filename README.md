@@ -16,12 +16,12 @@ I don’t really care much about academics or tech buzzwords – I just like lea
 - 💡 I code **for the fun of it**. If you’ve got something complicated enough to fry my brain – hand it over, I’ll try it.  
 - 🎮 Outside of all this, I’m just vibing.  
 
-📫 Reach out to me at: <a href="mailto:onipoinaka@gmail.com">onipoinaka@gmail.com</a>
+📫 Reach out to me at: <a href="mailto:onipinaka@gmail.com">onipinaka@gmail.com</a>
 <br>
 
 <!-- Social Links -->
 <div align="center">
-  <a href="mailto:onipoinaka@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white&color=black" /></a>
+  <a href="mailto:onipinaka@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white&color=black" /></a>
   <a href="https://linkedin.com/in/viveksharma0212"><img src="https://img.shields.io/badge/LinkedIn-%2312100E.svg?&style=for-the-badge&logo=linkedin&logoColor=white&color=black" /></a>
   <a href="https://www.instagram.com/viveksharamaaa_"><img src="https://img.shields.io/badge/Instagram-%2312100E.svg?&style=for-the-badge&logo=instagram&logoColor=white&color=black" /></a>
 </div>
@@ -71,7 +71,7 @@ I don’t really care much about academics or tech buzzwords – I just like lea
       <h3 align="center">Unnati 5eCell</h3>
       <div align="center">
         <a href="https://www.unnati5ecell.tech/" target="_blank">
-          <img src="https://www.unnati5ecell.tech/logo.png" width="500" style="object-fit: cover;" alt="Unnati">
+          <img src="https://img.shields.io/badge/UNNATI-white?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2Zy8+" width="400" alt="Unnati Logo (styled)">
         </a>
         <p>
           <a href="https://www.unnati5ecell.tech/" target="_blank">
@@ -105,20 +105,19 @@ I don’t really care much about academics or tech buzzwords – I just like lea
 
 <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="35">&nbsp;***Github Stats***
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
-<br>
+
 <p align="center">
-<table align="center">
-<tr>
-<td width="50%" align="center">
-    <img src="https://github-readme-stats.vercel.app/api?username=onipinaka&theme=nightowl&show_icons=true&count_private=true" />
-    <img src="https://github-readme-streak-stats.herokuapp.com/?user=onipinaka&theme=nightowl&hide_border=false" alt="Pinak streak" />
-</td>
-<td width="50%" align="center">
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=onipinaka&theme=nightowl&hide_border=false&langs_count=10"/>
-</td>
-</tr>
-</table>
+  <img src="https://github-readme-stats.vercel.app/api?username=onipinaka&theme=nightowl&show_icons=true&count_private=true" alt="GitHub Stats" />
 </p>
+
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=onipinaka&theme=nightowl" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=onipinaka&theme=nightowl&layout=compact" alt="Top Languages" />
+</p>
+
 <br>
 
 <img src="https://github.com/AnderMendoza/AnderMendoza/raw/main/assets/line-neon.gif" width="100%">
