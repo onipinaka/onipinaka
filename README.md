@@ -71,7 +71,7 @@ I don’t really care much about academics or tech buzzwords – I just like lea
       <h3 align="center">Unnati 5eCell</h3>
       <div align="center">
         <a href="https://www.unnati5ecell.tech/" target="_blank">
-          <img src="https://img.shields.io/badge/UNNATI-white?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2Zy8+" width="400" alt="Unnati Logo (styled)">
+          <img src="./e848d5d9-fca7-4ca7-9e99-eb07d7d72d89.png" width="400" alt="Unnati Logo">
         </a>
         <p>
           <a href="https://www.unnati5ecell.tech/" target="_blank">
@@ -107,7 +107,7 @@ I don’t really care much about academics or tech buzzwords – I just like lea
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=onipinaka&theme=nightowl&show_icons=true&count_private=true" alt="GitHub Stats" />
+  <img src="https://mystats-ruddy.vercel.app/api?username=onipinaka&theme=nightowl&show_icons=true&count_private=true" alt="GitHub Stats" />
 </p>
 
 <p align="center">
@@ -115,7 +115,7 @@ I don’t really care much about academics or tech buzzwords – I just like lea
 </p>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=onipinaka&theme=nightowl&layout=compact" alt="Top Languages" />
+  <img src="https://mystats-ruddy.vercel.app/api/top-langs/?username=onipinaka&theme=nightowl&layout=compact" alt="Top Languages" />
 </p>
 
 <br>
