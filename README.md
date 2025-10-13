@@ -22,10 +22,19 @@ I don’t really care much about academics or tech buzzwords – I just like lea
 
 <!-- Social Links -->
 <div align="center">
-  <a href="https://thepinakportfolio.vercel.app/">PortFolio</a>
-  <a href="mailto:onipinaka@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white&color=black" /></a>
-  <a href="https://linkedin.com/in/viveksharma0212"><img src="https://img.shields.io/badge/LinkedIn-%2312100E.svg?&style=for-the-badge&logo=linkedin&logoColor=white&color=black" /></a>
-  <a href="https://www.instagram.com/viveksharamaaa_"><img src="https://img.shields.io/badge/Instagram-%2312100E.svg?&style=for-the-badge&logo=instagram&logoColor=white&color=black" /></a>
+<a href="https://thepinakportfolio.vercel.app/">
+  <img src="https://img.shields.io/badge/Portfolio-%2312100E.svg?&style=for-the-badge&logo=vercel&logoColor=white&color=black" />
+</a>
+<a href="mailto:onipinaka@gmail.com">
+  <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white&color=black" />
+</a>
+<a href="https://linkedin.com/in/viveksharma0212">
+  <img src="https://img.shields.io/badge/LinkedIn-%2312100E.svg?&style=for-the-badge&logo=linkedin&logoColor=white&color=black" />
+</a>
+<a href="https://www.instagram.com/viveksharamaaa_">
+  <img src="https://img.shields.io/badge/Instagram-%2312100E.svg?&style=for-the-badge&logo=instagram&logoColor=white&color=black" />
+</a>
+
 </div>
 
 <br>
