@@ -22,7 +22,7 @@ I don’t really care much about academics or tech buzzwords – I just like lea
 
 <!-- Social Links -->
 <div align="center">
-<a href="https://thepinakportfolio.vercel.app/">
+<a href="https://viveksharma.tech/">
   <img src="https://img.shields.io/badge/Portfolio-%2312100E.svg?&style=for-the-badge&logo=vercel&logoColor=white&color=black" />
 </a>
 <a href="mailto:onipinaka@gmail.com">
