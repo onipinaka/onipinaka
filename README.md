@@ -73,46 +73,7 @@ I don’t really care much about academics or tech buzzwords – I just like lea
 <br>
 <br>
 
-<img src="https://media.giphy.com/media/WUlplcMpOCEmTGBtBW/giphy.gif" width="35">&nbsp; ***Currently Building***
-<img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
 
-<table>
-  <tr>
-    <td width="50%">
-      <h3 align="center">Unnati 5eCell</h3>
-      <div align="center">
-        <a href="https://www.unnati5ecell.tech/" target="_blank">
-          <img src="https://raw.githubusercontent.com/onipinaka/onipinaka/main/assets/unnati-logo.png" width="400" alt="Unnati Logo">
-        </a>
-        <p>
-          <a href="https://www.unnati5ecell.tech/" target="_blank">
-            <img src="https://img.shields.io/badge/PROJECT-LIVE-blue?style=for-the-badge&logo=github&logoColor=black">
-          </a>
-        </p>
-        <p><strong>Unnati </strong> is a Responsive Website built with the React.js and Tailwind v4, designed to empower entrepreneurship and innovation. Currently being actively developed and scaled. for upcoming event, will be used to get 1000+ registrations through this</p>
-      </div>
-    </td>
-  </tr>
-</table>
-<br>
-
-<table>
-  <tr>
-    <td width="50%">
-      <h3 align="center">Chubs Media</h3>
-      <div align="center">
-        <img src="https://media.tenor.com/z2UHG2YF0zAAAAAd/startup.gif" width="300" alt="Chubs Media Logo">
-        <p>
-          <a href="#" target="_blank">
-            <img src="https://img.shields.io/badge/AGENCY-LIVE-green?style=for-the-badge&logo=google&logoColor=black">
-          </a>
-        </p>
-        <p><strong>Chubs Media</strong> is a marketing and media creation agency I co-founded. In just <strong>2 months</strong>, it has grown to <strong>6+ clients</strong> and is already <strong>consistently generating revenue</strong>. We specialize in creative media and handle international logistics clients. 🚀</p>
-      </div>
-    </td>
-  </tr>
-</table>
-<br>
 
 <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="35">&nbsp;***Github Stats***
 <img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif">
