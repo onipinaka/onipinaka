@@ -10,10 +10,10 @@
 I’m a **Computer Science student**, almost halfway through my degree.  
 I don’t really care much about academics or tech buzzwords – I just like learning random stuff and executing it.  
 
-- ⚡ I’m a **MERN stack developer** .  
+- ⚡ I’m a **Techie with Entrepreneurial mindset ** .  
 - 🔧 I like to work with **hardware** too, because why should software have all the fun?  
 - 📜 Lowkey obsessed with **History, Law, and Geopolitics** (don’t ask me why, I don’t know either).  
-- 🚀 I co-founded **Chubs Media**, a marketing + media agency that’s **consistently generating revenue**, growing to **6+ clients in just 2 months**, including **international logistics companies**.  
+- 🚀 I co-founded **Chubs Media**, a marketing + media agency that’s **consistently generating revenue**, growing to **38+ clients in just 2 months**, including **international logistics companies**.  
 - 💡 I code **for the fun of it**. If you’ve got something complicated enough to fry my brain – hand it over, I’ll try it.  
 - 🎮 Outside of all this, I’m just vibing.  
 
